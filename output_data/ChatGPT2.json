@@ -1,0 +1,11 @@
+{
+  "model": "gpt-4.1-mini",
+  "result": {
+    "raw": "考察：\n\n- 請求番号は「請求番号 1001」から「1001」と判別。\n- 請求日「2024/05/31」。\n- 請求元会社名は「請求元 会社名 12345 エルム町 都道府県 12345」から「12345 エルム町 都道府県 12345」と推測。\n- 宛先は「顧求先 67890 オーク通り 都道府県 67890」から「67890 オーク通り 都道府県 67890」と推測。\n- 合計金額は表の「合計 825.00」から税抜き合計は「825.00」と読み取れる。\n- 消費税合計は記載なしのため空文字。\n- 合計（税込み）も記載なしのため空文字。\n- 商品明細は表の5品目。日付は記載なしのため空文字。\n- 各商品の品名、数量、単価、金額は表の通り。\n- 税率は記載なしのため空文字。\n\n---\n\n{\n  \"invoice_number\": \"1001\",\n  \"issuer\": \"12345 エルム町 都道府県 12345\",\n  \"issue_date\": \"2024-05-31\",\n  \"total_without_tax\": 825.00,\n  \"tax_total\": \"\",\n  \"total_with_tax\": \"\",\n  \"addressee\": \"67890 オーク通り 都道府県 67890\",\n  \"items\": [\n    {\n      \"date\": \"\",\n      \"name\": \"部品A\",\n      \"unit_price\": 50.00,\n      \"tax_rate\": \"\",\n      \"quantity\": 2,\n      \"amount\": 100.00\n    },\n    {\n      \"date\": \"\",\n      \"name\": \"部品B\",\n      \"unit_price\": 75.00,\n      \"tax_rate\": \"\",\n      \"quantity\": 3,\n      \"amount\": 225.00\n    },\n    {\n      \"date\": \"\",\n      \"name\": \"部品C\",\n      \"unit_price\": 100.00,\n      \"tax_rate\": \"\",\n      \"quantity\": 1,\n      \"amount\": 100.00\n    },\n    {\n      \"date\": \"\",\n      \"name\": \"部品D\",\n      \"unit_price\": 20.00,\n      \"tax_rate\": \"\",\n      \"quantity\": 5,\n      \"amount\": 100.00\n    },\n    {\n      \"date\": \"\",\n      \"name\": \"部品E\",\n      \"unit_price\": 150.00,\n      \"tax_rate\": \"\",\n      \"quantity\": 2,\n      \"amount\": 300.00\n    }\n  ]\n}"
+  },
+  "usage": {
+    "prompt_tokens": 2762,
+    "completion_tokens": 598,
+    "total_tokens": 3360
+  }
+}

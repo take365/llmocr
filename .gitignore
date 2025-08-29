@@ -1,0 +1,10 @@
+# Local runtime data and secrets
+archive/
+input/
+output/
+sample/
+tmp/
+.env
+.venv/
+__pycache__/
+*.log
